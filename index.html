@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CampusConnect - Home</title>
+  <link rel="stylesheet" href="style.css" />
+ 
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <nav class="navbar">
+    <div class="container">
+      <a href="index.html" class="logo">CampusConnect</a>
+      <ul class="nav-links">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li class="dropdown">
+          <a href="#">MCA ▾</a>
+          <ul class="dropdown-menu">
+            <li><a href="Msyllabus.html">Syllabus</a></li>
+            <li><a href="attendance.html">Attendance</a></li>
+          </ul>
+        </li>
+
+        <li class="dropdown">
+          <a href="#">BCA ▾</a>
+          <ul class="dropdown-menu">
+            <li><a href="Bsyllabus.html">Syllabus</a></li>
+            <li><a href="attendance.html">Attendance</a></li>
+          </ul>
+        </li>
+
+        <li><a href="exams.html">Exam Dates</a></li>
+        <li><a href="clubs.html">Clubs Info</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Intro Section -->
+  <header class="hero">
+    <div class="container">
+      <h1>Welcome to CampusConnect</h1>
+      <p>Track attendance, explore departments, and stay updated on events—all in one place.</p>
+      <a href="syllabus.html" class="btn">Explore Now</a>
+    </div>
+  </header>
+
+  <!-- Links Section -->
+  <section class="features">
+    <a href="abc.html" style="text-decoration: none; color: inherit;">
+    <div class="feature-card1">
+      <h3>Department Overview</h3>
+      <p>Explore subjects and syllabus for each department.</p>
+      <a href="mca.html" class="btn-sm">View MCA</a>
+      <a href="bca.html" class="btn-sm">View BCA</a>
+    </div>
+    </a>
+
+    <div class="feature-card2" id="pyqs">
+      <h3>Previous Years Questions</h3>
+      <p>Get previous years question papers for all departments.</p>
+      <a href="exams.html" class="btn-sm">View PYQs</a>
+    </div>
+
+    <script>
+      document.getElementById("pyqs").addEventListener("click", function(){ window.location.href="abc.html"});
+    </script>
+    <div class="feature-card3">
+      <h3>Attendance Tracker</h3>
+      <p>Calculate and monitor your attendance percentage.</p>
+      <a href="attendance.html" class="btn-sm">Track Attendance</a>
+    </div>
+    <div class="feature-card4">
+      <h3>Clubs Info</h3>
+      <p>Get details about cultural, sports, and tech clubs.</p>
+      <a href="clubs.html" class="btn-sm">Explore Clubs</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2025 CampusConnect. All rights reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>
